@@ -114,3 +114,6 @@ services:
         ports:
             # - "8000:80"
             - "8000:443"
+        volumes:
+            # Local-only mkcert certs; run `npm run generate-cert` in ../vue first
+            - ../vue/.cert:/etc/nginx/certs:ro
